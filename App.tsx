@@ -7,11 +7,10 @@
 
 import { StatusBar, useColorScheme } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import StateCounter from './src/State/StateCounter';
-import ReducerCounter from './src/Reducer/ReducerCounter';
-import ReduxCounter from './src/Redux/ReduxCounter';
 import { Provider } from 'react-redux';
 import { store } from './src/Redux/store';
+import { NavigationContainer } from '@react-navigation/native';
+import StackNavigation from './src/Navigations/StackNavigation';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -19,10 +18,10 @@ function App() {
   return (
     <SafeAreaProvider>
       <Provider store={store}>
-        <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-        <StateCounter />
-        <ReducerCounter />
-        <ReduxCounter />
+        <NavigationContainer>
+          <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
+          <StackNavigation />
+        </NavigationContainer>
       </Provider>
     </SafeAreaProvider>
   );

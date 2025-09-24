@@ -10,7 +10,7 @@ const ReduxCounter = () => {
 
   return (
     <View style={styles.container}>
-      <Text>ReduxCounter</Text>
+      <Text>Redux Counter</Text>
       <Text>Count: {count}</Text>
       <View style={styles.counterContainer}>
         <TouchableOpacity

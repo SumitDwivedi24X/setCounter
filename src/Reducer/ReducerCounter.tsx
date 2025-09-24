@@ -19,7 +19,7 @@ const ReducerCounter = () => {
   const [count, dispatch] = useReducer(reducer, initialCount);
   return (
     <View style={styles.container}>
-      <Text>ReducerCounter</Text>
+      <Text>Reducer Counter</Text>
       <Text>Count: {count}</Text>
       <View style={styles.counterContainer}>
         <TouchableOpacity
