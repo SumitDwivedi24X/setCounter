@@ -1,6 +1,6 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import BottomNavigation from './BottomNavigation';
+import DrawerNavigation from './DrawerNavigation';
 import ReducerCounter from '../Reducer/ReducerCounter';
 import { Ionicons } from '@react-native-vector-icons/ionicons';
 import { Colors } from '../Constant';
@@ -12,7 +12,7 @@ const StackNavigation = () => {
     <Stack.Navigator>
       <Stack.Screen
         name="Home"
-        component={BottomNavigation}
+        component={DrawerNavigation}
         options={{ headerShown: false }}
       />
       <Stack.Screen
